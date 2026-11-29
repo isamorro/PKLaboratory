@@ -164,7 +164,7 @@ test_that("un modelo creado se compila y se puede simular (sin base: sesión)", 
                       infusion = 0, simulate = 1)
     expect_true(all(is.finite(simulation()$CP)))
 
-    # Mismo nombre: se rechaza (RF-2.6).
+    # Mismo nombre: se rechaza.
     session$setInputs(bld_add = 2)
     expect_length(user_models(), 1)
 
@@ -232,7 +232,7 @@ test_that("editar un modelo cambia el mismo modelo sin duplicarlo (CU-5)", {
   })
 })
 
-test_that("el asistente genera el código y lo lleva al editor (RF-2.3)", {
+test_that("el asistente genera el código y lo lleva al editor", {
   sent <- list()
   assign("updateTextAreaInput", function(session, inputId, value, ...) {
     sent[[inputId]] <<- value
@@ -262,7 +262,7 @@ test_that("el asistente genera el código y lo lleva al editor (RF-2.3)", {
   })
 })
 
-test_that("se puede cargar el código desde un archivo .cpp (RF-2.2)", {
+test_that("se puede cargar el código desde un archivo .cpp", {
   sent <- list()
   assign("updateTextAreaInput", function(session, inputId, value, ...) {
     sent[[inputId]] <<- value

@@ -5,9 +5,9 @@
 #
 # Descripción:
 # Pruebas de unidad de la lectura y preparación de los datos del análisis
-# poblacional: separador del CSV (RF-3.2), límite de filas (RNF-11),
-# detección de columnas y covariables (RF-3.3 y RF-3.7) y conversión de
-# unidades (RF-3.4). Se usa el conjunto de datos Theoph de R.
+# poblacional: separador del CSV, límite de filas,
+# detección de columnas y covariables y conversión de
+# unidades. Se usa el conjunto de datos Theoph de R.
 # ============================================================
 
 theoph <- function() {

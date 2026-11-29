@@ -5,8 +5,8 @@
 #
 # Descripción:
 # Pruebas del componente de modelos del usuario: validación, compilación
-# con mrgsolve y simulación de prueba (RF-2.7 y RF-2.8), serialización
-# para guardarlos (RNF-22) y limpieza de los archivos compilados.
+# con mrgsolve y simulación de prueba, serialización
+# para guardarlos y limpieza de los archivos compilados.
 # ============================================================
 
 user_spec <- function(code) {

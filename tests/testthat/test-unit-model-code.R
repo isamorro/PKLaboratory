@@ -5,9 +5,9 @@
 #
 # Descripción:
 # Pruebas de unidad de la validación de los modelos del usuario: el código
-# de mrgsolve (validate_model_code(), RNF-12), el nombre del modelo
-# (check_model_name(), RF-2.6) y la traducción a C++ del asistente
-# (math_cpp() y generate_component_code(), RF-2.3). Se comprueba que el
+# de mrgsolve (validate_model_code()), el nombre del modelo
+# (check_model_name()) y la traducción a C++ del asistente
+# (math_cpp() y generate_component_code()). Se comprueba que el
 # código admitido pasa y que se rechazan las construcciones que permitirían
 # ejecutar algo distinto de un modelo farmacocinético.
 # ============================================================

@@ -5,13 +5,13 @@
 #
 # Descripción:
 # Pruebas del componente de simulación (validación + mrgsolve), de caja
-# negra: se comparan los resultados con la ejecución directa de mrgsolve
-# (RNF-5), con la solución analítica del modelo monocompartimental, entre
-# ejecuciones repetidas (RNF-6), y se mide el tiempo de respuesta con los
-# modelos de la biblioteca (RNF-9).
+# negra: se comparan los resultados con la ejecución directa de mrgsolve,
+# con la solución analítica del modelo monocompartimental y entre
+# ejecuciones repetidas, y se mide el tiempo de respuesta con los
+# modelos de la biblioteca.
 # ============================================================
 
-# Tiempo máximo de una simulación ya compilada (RNF-9), en segundos.
+# Tiempo máximo de una simulación ya compilada, en segundos.
 max_simulation_seconds <- 1
 
 test_that("los resultados coinciden con mrgsolve ejecutado directamente", {

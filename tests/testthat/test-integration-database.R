@@ -5,9 +5,9 @@
 #
 # Descripción:
 # Pruebas de integración con PostgreSQL: guardar, leer, compartir, editar
-# y borrar modelos (operaciones CRUD), permisos del propietario (RNF-17),
-# coherencia del catálogo compartido (RNF-20), límite de modelos
-# (RNF-11), tokens de sesión (RNF-16) y borrado en cascada.
+# y borrar modelos (operaciones CRUD), permisos del propietario,
+# coherencia del catálogo compartido, límite de modelos,
+# tokens de sesión y borrado en cascada.
 #
 # Usan la base de datos configurada en .Renviron, así que solo se ejecutan
 # si se pide expresamente con PKLAB_TEST_DB=true. Crean dos usuarios
@@ -85,7 +85,7 @@ test_that("al compartirlo lo ven los demás y cambia la huella del catálogo", {
   expect_true(id %in% list_user_models(db, other)$id)
   expect_equal(get_user_model(db, id, other)$definition, code)
 
-  # Editarlo también cambia la huella (RF-2.17).
+  # Editarlo también cambia la huella.
   shared_now <- shared_catalog_version(db)
   edited <- spec("Compartido")
   edited$code <- sub("CL = 1", "CL = 2", code)

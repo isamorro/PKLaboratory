@@ -7,7 +7,7 @@
 # Pruebas de unidad de la validación de las simulaciones
 # (validate_simulation() y check_param_rules()). Son pruebas de caja negra:
 # se eligen clases de equivalencia (valores válidos y no válidos) y los
-# valores límite de cada dato, según RF-1.11 y RNF-13.
+# valores límite de cada dato.
 # ============================================================
 
 # Configuración válida de partida; cada prueba cambia un solo dato.

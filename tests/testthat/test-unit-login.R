@@ -5,8 +5,8 @@
 #
 # Descripción:
 # Pruebas de unidad de la autenticación que no necesitan base de datos:
-# el bloqueo tras intentos fallidos (RF-5.3), el hash de las contraseñas
-# (RNF-15) y de los tokens de sesión (RNF-16). El instante actual se pasa
+# el bloqueo tras intentos fallidos, el hash de las contraseñas
+# y de los tokens de sesión. El instante actual se pasa
 # como argumento para probar la ventana de 15 minutos y el bloqueo de 5
 # sin esperar.
 # ============================================================

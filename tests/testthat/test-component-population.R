@@ -7,8 +7,8 @@
 # Pruebas del componente de análisis poblacional (mrgsolve + nlme). Se
 # reproduce el ejemplo de la teofilina de Pinheiro y Bates y se comparan
 # los resultados de la aplicación con los de nlme ejecutado directamente
-# con SSfol (RNF-7). También se prueba que el ajuste en un proceso aparte
-# no bloquea la sesión (RNF-10).
+# con SSfol. También se prueba que el ajuste en un proceso aparte
+# no bloquea la sesión.
 # ============================================================
 
 theoph <- function() {
